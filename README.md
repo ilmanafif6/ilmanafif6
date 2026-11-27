@@ -34,11 +34,24 @@ Network : OpenWrt / AsusWRT-Merlin / Cloudflare Zero-Trust Tunnels
 Status  : tinkering with kernel schedulers, voltage tables & media encoders
 ```
 
----
-
-
-
 <div align="center">
+
+  <!-- Animated Neon Divider Bar -->
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=1,11,21&height=4&section=header&animation=twinkling" width="100%" alt="Divider" />
+
+  <br/><br/>
+
+  <!-- Floating Tech / Terminal Tech Stack Icons -->
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=linux,bash,c,cpp,py,androidstudio,docker,cloudflare,neovim,git&theme=dark" alt="Tech Stack" />
+  </a>
+
+  <br/><br/>
+
+  <!-- Animated Matrix / Terminal Terminal GIF -->
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="550" alt="Terminal Coding Animation" />
+
+  <br/><br/>
 
   <!-- Animated Footer Wave -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21&height=100&section=footer" width="100%" alt="Footer" />
