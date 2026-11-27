@@ -1,50 +1,52 @@
-### hey, i'm ilman.
-
-tinkerer & builder based in kudus, central java. mostly spending time around android low-level systems, custom kernel tuning, self-hosted services, and multimedia workflows.
-
----
+<div align="center">
 
 ```text
-$ whoami
-ilman afif hibatullah (alpha)
-focus   : android internals, gki kernel builds, linux/automation, video pipelines
-hosting : self-hosted homelab on openwrt / cloudflare tunnels
-site    : [https://ilmanafif.my.id](https://ilmanafif.my.id)
+               __      __          
+  ____ _  ____/ /_    / /_  ____ _ 
+ / __ `/ / __  / /_  / __ \/ __ `/ 
+/ /_/ / / /_/ / _  \/ / / / /_/ /  
+\__,_/  \__,_/_/ /_/_/ /_/\__,_/   
+```
+
+**ilman afif hibatullah**  
+*systems, low-level android & hardware engineering*
+
+`kernel space` • `custom roms` • `homelab / network` • `multimedia pipelines`
+
+<br/>
+
+[![website](https://img.shields.io/badge/site-ilmanafif.my.id-000000?style=flat-square&logo=safari&logoColor=white)](https://ilmanafif.my.id)
+[![telegram](https://img.shields.io/badge/tg-@ilmanafif-000000?style=flat-square&logo=telegram&logoColor=white)](https://t.me/ilmanafif)
+[![location](https://img.shields.io/badge/loc-kudus%2C%20id-000000?style=flat-square&logo=google-maps&logoColor=white)](#)
+
+</div>
+
+<br/>
+
+```bash
+ilman@alpha:~$ neofetch --stdout
+OS      : Linux (Debian / Zorin / Arch) & Android AOSP
+Host    : B450-Platform & Custom LiFePO4 Battery Backed System
+Kernel  : 5.10-GKI (ThinLTO / BBRv3 / KernelSU-Next / SuSFS)
+Shell   : bash / zsh
+Network : OpenWrt / AsusWRT-Merlin / Cloudflare Zero-Trust Tunnels
+Status  : tinkering with kernel schedulers, voltage tables & media encoders
 ```
 
 ---
 
-#### 🛠 technical playground
+### ⚙️ stack & environment
 
-- **core & systems:**
-  - linux (debian/arch/zorin), bash scripting, c/c++, python
-  - android internals: kernelsu-next, susfs, gki 5.10 compilation, thinlto, bbrv3
-  - hardware & power: custom pc builds, bios & memory timings, gpu/cpu undervolting, lifepo4 battery setups
-
-- **network & self-hosting:**
-  - openwrt routing, asuswrt-merlin, cloudflare tunnels, docker containers
-  - private media streaming & headless home server management
-
-- **creative engineering:**
-  - color grading, raw video encoding/transcoding pipelines, ffmpeg, premiere pro workflows
+```
+core systems   : C, C++, Bash, Python, Clang/LLVM, Docker
+android internals: Kernel compilation (GKI), Konabess GPU tables, Root scripts, Init hooks
+hardware & low : BIOS tuning, PBO/Curve optimizer, Undervolting, BMS/LiFePO4 assemblies
+routing & ops  : OpenWrt, Cloudflare Tunnels, Reverse Proxy, Navidrome
+video tech     : FFMPEG pipelines, ProRes/HEVC/AVC encode, Color grading pipelines
+```
 
 ---
 
-#### 📌 selected repositories & tools
-
-- **[alphacore](https://github.com/ilmanafif/alphacore)**  
-  custom android root manager & telemetry monitor. features real-time cpu/gpu load, battery diagnostics, hbm toggles, and memory tuning.
-
-- **[android-kernel-manifests](https://github.com/ilmanafif/android-kernel-manifests)**  
-  custom clang/thinlto builds targeting sm8450 platforms. tuned for thermal efficiency and optimized scheduler behavior.
-
-- **[dotfiles-and-scripts](https://github.com/ilmanafif/dotfiles-and-scripts)**  
-  collection of shell & batch automation scripts for system maintenance, battery health diagnostics, and video encoding pipelines.
-
----
-
-#### 📡 where to reach me
-
-- **web:** [ilmanafif.my.id](https://ilmanafif.my.id)
-- **telegram:** [@ilmanafif](https://t.me/ilmanafif)
-- **email:** [contact@ilmanafif.my.id](mailto:contact@ilmanafif.my.id)
+<div align="center">
+  <sub>tinkered with terminal, coffee, and minimal overhead.</sub>
+</div>
