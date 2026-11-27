@@ -36,17 +36,7 @@ Status  : tinkering with kernel schedulers, voltage tables & media encoders
 
 ---
 
-### ⚙️ stack & environment
 
-```text
-core systems   : C, C++, Bash, Python, Clang/LLVM, Docker
-android low    : Kernel compilation (GKI), Konabess GPU tables, Root scripts, Init hooks
-hardware & mod : BIOS memory timings, PBO curve, Undervolting, BMS / LiFePO4 pack builds
-network & ops  : OpenWrt, Cloudflare Tunnels, Reverse Proxy, Navidrome
-video engine   : FFMPEG pipelines, ProRes / HEVC encoding, Color grading pipelines
-```
-
----
 
 <div align="center">
 
